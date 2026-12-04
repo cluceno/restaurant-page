@@ -1,0 +1,119 @@
+/*!**************************!*\
+  !*** css ./src/home.css ***!
+  \**************************/
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.nav {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+
+    background-color: black;
+}
+
+button{
+    padding: 1rem 2rem;
+    margin: 1rem;
+    border-radius: 8px;
+    border-style: none;
+    background-color: rgb(224, 174, 83);
+}
+
+h1 {
+    margin: 2rem;
+
+}
+
+.cat-picture{
+    width: 600px;
+    height: auto;
+
+    display: block;
+    margin: 0 auto;
+}
+
+.welcome-text {
+    width: 300px;
+}
+
+.content {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: orange;
+}
+
+.location-outer {
+    padding-bottom: 1rem;
+}
+
+.footer {
+    text-align: center;
+    padding: 0.5rem;
+
+    background-color: black;
+    color: white;
+}
+/*!**************************!*\
+  !*** css ./src/menu.css ***!
+  \**************************/
+.menu-container {
+    flex: 1;
+    align-self: stretch;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+h4 {
+    padding-bottom: 1rem;
+}
+
+.card {
+    background-color: black;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    width: 400px;
+    color: white;
+}
+
+
+/*!***************************!*\
+  !*** css ./src/about.css ***!
+  \***************************/
+
+.about-container {
+    background-color: black;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    width: 600px;
+    color: white;
+
+    margin: auto;
+}
+
+h2 {
+    padding-bottom: 1rem;
+}
